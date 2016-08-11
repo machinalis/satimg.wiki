@@ -33,4 +33,15 @@ The corresponding class label for those samples is the same: `klass`. So I repea
     training_labels += [klass] * len(class_train_objects)
 ```
 
+For example, suppose objects 
+* A, B, C are samples of class 1
+* M, N are samples of class 2, and
+* Z is a sample of class 3
+
+then, the resulting lists are:
+```python
+training_objects = [A, B, C, M, N, Z]
+training_labels  = [1, 1, 1, 2, 2, 3]
+```
+
 Hope this explanation helps...
